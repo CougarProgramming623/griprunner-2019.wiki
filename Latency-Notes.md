@@ -12,5 +12,7 @@ Trial 1 = 360 ms - discarding because of improved unveiling method
 Trial 2 = 310 ms
 Trial 3 = 370 ms
 Trial 4 = 430 ms
+starting to suspect something might be "accumulating"
 hit enter on the ssh
-Trial 5 = 
+Trial 5 = 440 ms
+why is it getting slower?
