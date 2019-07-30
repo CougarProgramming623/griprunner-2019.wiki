@@ -18,3 +18,8 @@ starting to suspect something might be "accumulating"
 * Trial 5 = 440 ms
 why is it getting slower?
 * added fflush after printf for each contour
+* recompiled grip because had to redraw green rectangles
+* Trial 6 = 260 ms
+* Trial 7 = 200 ms
+* Trial 8 = 310 ms
+* Trial 9 = 290 ms
